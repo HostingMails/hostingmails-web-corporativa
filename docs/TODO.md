@@ -49,22 +49,17 @@ el bloque `.pricing__footnote--warn` de `Pricing.vue`.
 
 ## Infraestructura
 
-Va en **VPS propias de Hetzner**, no en Hostinger: `vps-dev` (desarrollo por SSH),
-`vps-prod` (la web) y `vps-mail` (Mailcow, el producto). El paso a paso está en
+Va en **VPS propias de Hetzner**, no en Hostinger: `vps-jordi-dev-01` (antes `vps-dev-01`,
+desarrollo), `vps-comun-prod-01` (antes `vps-prod-01`, la web) y `vps-mail` (Mailcow, el
+producto, aún sin crear). El paso a paso está en
 [guides/vps-dev-setup.md](guides/vps-dev-setup.md) y
 [guides/vps-prod-setup.md](guides/vps-prod-setup.md).
 
 - [ ] **Pasarme la IP de `vps-mail`** para acabar de documentar el producto.
-      (`vps-dev-01` = `178.105.61.82` y `vps-prod-01` = `88.99.84.127` ya están,
-      con sus atajos `ssh vps-dev` y `ssh vps-prod` funcionando.)
-- [ ] Borrar de `/home/jordi/.ssh` en vps-dev las claves de otros proyectos que
+      (`vps-jordi-dev-01` = `178.105.61.82` y `vps-comun-prod-01` = `88.99.84.127` ya están.)
+- [ ] Borrar de `/home/jordi/.ssh` en `vps-jordi-dev-01` las claves de otros proyectos que
       se copiaron al crear el usuario (`id_ed25519_cartadigital`,
       `id_ed25519_tpvofasty`), si no las usas desde ese usuario.
-- [ ] **Cambiar el registro DNS**: `hostingmails.demo.webscrafting.com` apunta hoy
-      a `178.105.61.82` (la VPS del CRM) y tiene que ir a `88.99.84.127`. Se toca
-      en Hostinger, que es donde están los nameservers de `webscrafting.com`.
-- [ ] Instalar la **GitHub App de Coolify** en la organización HostingMails y darle
-      acceso al repo — paso 2 de la guía de prod. Sin eso no hay auto-deploy.
 - [ ] Dominio definitivo para el producto.
 - [ ] Decidir si quieres ver el trabajo en curso solo por túnel SSH (lo montado)
       o expuesto en un `dev.` público.
